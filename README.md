@@ -34,7 +34,7 @@ ExifViper/
 ## Installation
 
 ```bash
-git clone [https://github.com/](https://github.com/)<your-username>/ExifViper.git
+git clone [https://github.com/](https://github.com/)RIAO124/ExifViper.git
 cd ExifViper
 python -m venv .venv
 # Windows:
